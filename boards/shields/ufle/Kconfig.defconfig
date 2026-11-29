@@ -1,0 +1,29 @@
+# Copyright (c) 2026 Gui Uzeda
+# SPDX-License-Identifier: MIT
+
+if SHIELD_UFLE_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "Ufle"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif # SHIELD_UFLE_LEFT
+
+if SHIELD_UFLE_LEFT || SHIELD_UFLE_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+if ZMK_BACKLIGHT
+
+config PWM
+    default y
+
+config LED_PWM
+    default y
+
+endif # ZMK_BACKLIGHT
+
+endif # SHIELD_UFLE_LEFT || SHIELD_UFLE_RIGHT

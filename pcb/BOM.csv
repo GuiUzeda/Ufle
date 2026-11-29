@@ -1,0 +1,24 @@
+Category,Component,Value / Part Number,Package / Footprint,Qty Left,Qty Right,Qty Total,Designators (L / R),Est. Unit USD,Notes / Search Term
+MCU,Wireless Controller,SuperMini nRF52840 (or nice!nano v2),Pro Micro 24-pin Castellated (B.Cu drop-in),1,1,2,U1 / U1,3.50,Solder inverted face-up on B.Cu through PCB U-notch; Pin 24 RAW/B+ wired directly
+Display,Sharp Memory Display,nice!view (LS011B7DH03),5-pin 2.54mm SPI Header (F.Cu),1,1,2,J1 / J1,18.00,Official 5-pin SPI (1=MOSI 2=SCK 3=VCC 4=GND 5=CS)
+Display,Display Socket,2.54mm 5-pin Low-Profile Female Header,1x5 THT 2.54mm,1,1,2,J1 / J1,0.25,Optional (makes nice!view removable)
+Switch,Low-Profile Keyswitch,Kailh Choc V1 (PG1350),Choc V1 5-hole,29,29,58,SW_0_0..SW_4_5 / SW_0_0..SW_4_4,0.35,Red Pro / Sunset / Robin / Ambient
+Switch,Hotswap Socket,Kailh CPG135001S30,Choc V1 SMD Hotswap (B.Cu),29,29,58,SW_0_0..SW_4_5 / SW_0_0..SW_4_4,0.10,Requires 1.6 mm PCB thickness
+Control,Vertical Rotary Encoder,"Alps EC11 / EC11E (20 detents, 15mm shaft)",EC11 5-pin w/ switch THT,1,0,1,SW_ENC / -,1.50,Must be 5-pin with push switch
+Control,Encoder Knob,6mm D-shaft Low-Profile Knob (or 3D-printed ufle_ec11_knob.stl),"15mm OD, 9mm H (6mm D-shaft + M7 bore)",1,0,1,SW_ENC / -,0.00,Printable STL ready in case/controls/ufle_ec11_knob.stl
+Control,5-Way Navigation Switch,ALPS SKRHAAE010 (+ 3D-printed ufle_5way_cap.stl),7.35x7.5x1.8mm 6-pin SMD (F.Cu),0,1,1,- / SW_JOY,1.80,4-dir + center push; cap STL in case/controls/ufle_5way_cap.stl
+Diode,Matrix Switching Diode,1N4148W (LCSC C81598),SOD-123 SMD (B.Cu),30,34,64,"D_*, D_ENC / D_*, D_J0..4",0.02,Includes EC11 & 5-way anti-ghosting
+LED,Addressable RGB Underglow,SK6812MINI-E (LCSC C5149201),3.2x2.8mm Reverse-Mount (B.Cu),7,7,14,LED1..LED7 / LED1..LED7,0.10,Shines through dog-bone PCB cutouts; Pin 3 (GND) notched
+Capacitor,Bulk VCC Decoupling,10 uF 10V X5R/X7R (LCSC C15850),0805 SMD (B.Cu),1,1,2,C_BULK / C_BULK,0.02,VCC-GND bulk cap beside J1 / U1
+Capacitor,RGB Rail Decoupling,100 nF 16V X7R (LCSC C49678),0805 SMD (B.Cu),1,1,2,C_DEC1 / C_DEC1,0.01,VCC-GND local bypass beside LED1
+LED,PWM Backlight LED,White/Warm-White LED (0805),0805 SMD (B.Cu),4,4,8,D_BL1..D_BL4 / D_BL1..D_BL4,0.02,Driven by Q1 PWM0
+Resistor,Backlight Current Limit,220 Ohm 1/8W (LCSC C17557),0805 SMD (B.Cu),4,4,8,R_BL1..R_BL4 / R_BL1..R_BL4,0.01,1 per backlight LED
+Transistor,PWM Backlight N-MOSFET,AO3400A or 2N7002 (LCSC C20917),SOT-23 SMD (B.Cu),1,1,2,Q1 / Q1,0.05,Low-side PWM switch
+Resistor,MOSFET Gate Resistor,100 Ohm 1/8W (LCSC C17408),0805 SMD (B.Cu),1,1,2,R_GATE / R_GATE,0.01,In series with P0.09
+Resistor,MOSFET Gate Pull-Down,10 kOhm 1/8W (LCSC C17414),0805 SMD (B.Cu),1,1,2,R_PD / R_PD,0.01,Keeps backlight off in sleep/reset
+Power,Slide Power Switch,MSK12C02 (LCSC C431540),SMD Side-Actuated SPDT (B.Cu),1,1,2,SW_PWR / SW_PWR,0.15,Top-outer edge on B.Cu (actuator faces outward)
+Control,Reset Tactile Switch,3x6mm 2-Pin SMD Tactile (LCSC C2936178),3x6mm 2-pin SMD (B.Cu),1,1,2,SW_RST / SW_RST,0.10,Aligns with stock bottom reset hole
+Power,Battery Connector,JST-PH 2-pin 2.0mm Right-Angle (S2B-PH-K-S / LCSC C295747),2-pin 2.0mm R/A THT (F.Cu),1,1,2,J2 / J2,0.10,"4.5mm height; Pin 1 (sq) = BAT+, Pin 2 = GND"
+Power,LiPo Battery,3.7V LiPo (401230 150mAh or 501230 180mAh),JST-PH 2.0mm plug (fits 17x41x5.4mm bay above drop-in U1),1,1,2,External,3.50,Apply Kapton tape over U1; verify polarity before plugging in!
+Mechanical,Standoffs & Screws,M2 screws (6mm/8mm) + M2x3mm heat-set inserts,5 case + 2 cover per half,7,7,14,H1..H5 + NV cover (L/R),0.10,10x case mounting + 4x nice!view cover
+Mechanical,Case Plates & Keycaps,3D-printed top/bottom plates + 58 Choc keycaps,See case/*.stl,1,1,2,case/,—,Already generated in case/

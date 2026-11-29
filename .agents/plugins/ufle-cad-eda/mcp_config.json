@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "freecad": {
+      "command": "uvx",
+      "args": [
+        "freecad-mcp"
+      ]
+    },
+    "konnect": {
+      "command": "python3",
+      "args": [
+        ".agents/plugins/ufle-cad-eda/konnect_mcp_proxy.py"
+      ]
+    },
+    "prusa": {
+      "url": "https://mcp.prusa3d.com/mcp"
+    }
+  }
+}

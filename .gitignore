@@ -1,0 +1,25 @@
+# ZMK / West
+.west/
+build/
+modules/
+zephyr/
+zmk/
+
+# Large generated binaries (attach to GitHub Releases via `make release`)
+slices/
+pcb/3d/
+dist/
+pcb/*/gerbers/
+pcb/*/*_gerbers.zip
+
+# KiCad temporary & lock files
+*.lck
+*-backups/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store

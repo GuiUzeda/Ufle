@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ufle")(type "KiCad")(uri "${KIPRJMOD}/../libs/ufle.pretty")(options "")(descr "Ufle footprints"))
+)

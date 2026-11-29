@@ -1,0 +1,8 @@
+# Copyright (c) 2026 Gui Uzeda
+# SPDX-License-Identifier: MIT
+
+config SHIELD_UFLE_LEFT
+    def_bool $(shields_list_contains,ufle_left)
+
+config SHIELD_UFLE_RIGHT
+    def_bool $(shields_list_contains,ufle_right)
